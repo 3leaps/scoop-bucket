@@ -1,12 +1,12 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Cloud object storage crawl, inspect, and streaming CLI",
   "homepage": "https://github.com/3leaps/gonimbus",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/3leaps/gonimbus/releases/download/v0.5.2/gonimbus-windows-amd64.exe",
-      "hash": "6f3d683af36ead482f8a9bca4cc8a0d42ec7fbe808cdc7cd67544a974269612e",
+      "url": "https://github.com/3leaps/gonimbus/releases/download/v0.5.3/gonimbus-windows-amd64.exe",
+      "hash": "759be67aa1549928fb5348163579f21d22c9403fb276a2f7c00c36c468ab1bfe",
       "bin": [
         [
           "gonimbus-windows-amd64.exe",
@@ -15,8 +15,8 @@
       ]
     },
     "arm64": {
-      "url": "https://github.com/3leaps/gonimbus/releases/download/v0.5.2/gonimbus-windows-arm64.exe",
-      "hash": "b8bfdf53f2714000dda7b000ad72a0587156cff5ccf6329c4f4c45f7ae76d0cc",
+      "url": "https://github.com/3leaps/gonimbus/releases/download/v0.5.3/gonimbus-windows-arm64.exe",
+      "hash": "931c9509ceb0b4e3748be40f57462cabd37f64d2261664a2edf70d9a4d7455f3",
       "bin": [
         [
           "gonimbus-windows-arm64.exe",
